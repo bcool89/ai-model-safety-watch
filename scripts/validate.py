@@ -16,9 +16,21 @@ def validate(d):
     assert len(d["organizations"])>=50
     assert len(d["domains"])==15
     assert all(s["url"].startswith("https://") for s in d["sources"])
+    ids=[s["id"] for s in d["sources"]]
+    assert len(set(ids))==len(ids), "duplicate source IDs"
+    for domain in d["domains"]:
+        assert domain["status"] in {"Measured subset","Partial","Unscored"}, domain["domain"]
+        assert all(x.strip() in ids for x in domain["evidence"].split(",")), domain["domain"]+" source reference"
+    assert all(s in ids for s in d.get("review",{}).get("highlightIds",[])), "unresolved highlighted source"
 validate(latest)
+dates=[row["date"] for row in index["snapshots"]]
+assert dates==sorted(set(dates)), "snapshot dates must be unique and chronological"
+assert dates and latest["asOf"]==dates[-1], "latest date must be newest indexed snapshot"
+assert set(p.name for p in (root/"snapshots").glob("*.json"))=={date+".json" for date in dates}, "archive/index mismatch"
 for row in index["snapshots"]:
+    assert row["file"]=="snapshots/"+row["date"]+".json", "snapshot path/date mismatch"
     d=json.loads((root/row["file"]).read_text())
     validate(d); assert d["asOf"]==row["date"]
-assert any(latest==json.loads((root/r["file"]).read_text()) for r in index["snapshots"])
+assert latest==json.loads((root/index["snapshots"][-1]["file"]).read_text()), "latest differs from newest archive"
+assert (root/"latest.json").read_bytes()==(root/index["snapshots"][-1]["file"]).read_bytes(), "latest file must be byte-identical to newest archive"
 print("Validated latest and",len(index["snapshots"]),"archived snapshot(s).")

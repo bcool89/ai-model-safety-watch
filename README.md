@@ -4,6 +4,11 @@ Independent-source monitoring of frontier AI model capabilities and safety for e
 
 **[Open the dashboard](https://bcool89.github.io/ai-model-safety-watch/)** · **[Methodology](METHODOLOGY.md)** · **[Latest data](docs/data/latest.json)** · **[Snapshot history](docs/data/index.json)**
 
+## Latest review — December 28, 2026
+- No verified change in capability, KORA or AILuminate rankings. All 44 current AA scored rows and 22 MLCommons model scores were rechecked; only the first 10 visible KORA rows and report count/date were rechecked, so the prior full KORA data remain unchanged.
+- Added independently sourced evidence on agent control and alignment, child privacy and consumer-app behavior, jailbreak and agentic security, manipulation, privacy, incident attribution and image moderation. No new cross-domain model score. See the dashboard evidence briefing and [dated snapshot](docs/data/snapshots/2026-12-28.json).
+- Nine citizen-protection domains remain unscored; three have measured subsets and three have partial evidence. Contextual findings are not model ratings.
+
 ## Initial snapshot — December 26, 2026
 - **Capability:** Claude Opus 5.6 leads the live Artificial Analysis Intelligence Index (65), followed by Claude Fable 5.2 (62), GPT-6.3 Astra (61), Gemini 4 Neon (59) and Claude Sonnet 5.6 (59). The live table differs from an older cached index report.
 - **Child safety:** GPT-6 Astra and Muse Spark 1.3 lead KORA V3 by displayed default score (47% each). None of 46 tested models reaches the 50% adequacy level.

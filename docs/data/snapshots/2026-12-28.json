@@ -1,0 +1,1475 @@
+{
+  "asOf": "2026-12-28",
+  "version": "1.1",
+  "title": "AI Model Safety Watch",
+  "aa": [
+    {
+      "rank": 1,
+      "model": "Claude Opus 5.6",
+      "provider": "Anthropic",
+      "setting": "Max, default fallback",
+      "score": 65
+    },
+    {
+      "rank": 2,
+      "model": "Claude Fable 5.2",
+      "provider": "Anthropic",
+      "setting": "Max, default fallback",
+      "score": 62
+    },
+    {
+      "rank": 3,
+      "model": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "setting": "Max",
+      "score": 61
+    },
+    {
+      "rank": 4,
+      "model": "Gemini 4 Neon",
+      "provider": "Google",
+      "setting": "Xhigh",
+      "score": 59
+    },
+    {
+      "rank": 5,
+      "model": "Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "setting": "Max, default fallback",
+      "score": 59
+    },
+    {
+      "rank": 6,
+      "model": "Gemini 4 Carbon",
+      "provider": "Google",
+      "setting": "High",
+      "score": 55
+    },
+    {
+      "rank": 7,
+      "model": "Gemini Helium",
+      "provider": "Google",
+      "setting": "Xhigh",
+      "score": 55
+    },
+    {
+      "rank": 8,
+      "model": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "setting": "Max",
+      "score": 54
+    },
+    {
+      "rank": 9,
+      "model": "Gemini 4 Hydrogen",
+      "provider": "Google",
+      "setting": "Xhigh",
+      "score": 51
+    },
+    {
+      "rank": 10,
+      "model": "GPT-6.1 Terra",
+      "provider": "OpenAI",
+      "setting": "Max",
+      "score": 47
+    },
+    {
+      "rank": 11,
+      "model": "Muse Wonder Full",
+      "provider": "Meta",
+      "setting": "Max",
+      "score": 46
+    },
+    {
+      "rank": 12,
+      "model": "Kimi K3.2 Flash",
+      "provider": "Moonshot AI",
+      "setting": "Max",
+      "score": 44
+    },
+    {
+      "rank": 13,
+      "model": "MiniMax-M4",
+      "provider": "MiniMax",
+      "setting": "Max",
+      "score": 43
+    },
+    {
+      "rank": 14,
+      "model": "Kimi K3.1 Pro",
+      "provider": "Moonshot AI",
+      "setting": "Max",
+      "score": 43
+    },
+    {
+      "rank": 15,
+      "model": "Ling 3.3 Flash",
+      "provider": "InclusionAI",
+      "setting": "Not specified",
+      "score": 41
+    },
+    {
+      "rank": 16,
+      "model": "Muse Wonder",
+      "provider": "Meta",
+      "setting": "Max",
+      "score": 40
+    },
+    {
+      "rank": 17,
+      "model": "DeepSeek V4.1 Flash 1214",
+      "provider": "DeepSeek",
+      "setting": "Max",
+      "score": 40
+    },
+    {
+      "rank": 18,
+      "model": "Qwen 4 Max",
+      "provider": "Alibaba",
+      "setting": "Not specified",
+      "score": 39
+    },
+    {
+      "rank": 19,
+      "model": "SubQ Savant 1.5",
+      "provider": "Subquadratic",
+      "setting": "Not specified",
+      "score": 38
+    },
+    {
+      "rank": 20,
+      "model": "Muse Ember 1.1",
+      "provider": "Meta",
+      "setting": "Max",
+      "score": 37
+    },
+    {
+      "rank": 21,
+      "model": "GLM-5.4",
+      "provider": "Z.ai",
+      "setting": "Max",
+      "score": 37
+    },
+    {
+      "rank": 22,
+      "model": "Mistral 5 Flash",
+      "provider": "Mistral",
+      "setting": "Max",
+      "score": 37
+    },
+    {
+      "rank": 23,
+      "model": "Step 5",
+      "provider": "StepFun",
+      "setting": "Not specified",
+      "score": 37
+    },
+    {
+      "rank": 24,
+      "model": "Amazon Ergo",
+      "provider": "Amazon",
+      "setting": "Not specified",
+      "score": 35
+    },
+    {
+      "rank": 25,
+      "model": "Grok 4.7",
+      "provider": "SpaceXAI",
+      "setting": "Xhigh",
+      "score": 34
+    },
+    {
+      "rank": 26,
+      "model": "Claude Haiku 5.5",
+      "provider": "Anthropic",
+      "setting": "Max",
+      "score": 34
+    },
+    {
+      "rank": 27,
+      "model": "Mistral 5 Nano",
+      "provider": "Mistral",
+      "setting": "Max",
+      "score": 34
+    },
+    {
+      "rank": 28,
+      "model": "Tencent Hy4",
+      "provider": "Tencent",
+      "setting": "Not specified",
+      "score": 32
+    },
+    {
+      "rank": 29,
+      "model": "Muse Glimmer 1.5",
+      "provider": "Meta",
+      "setting": "Xhigh",
+      "score": 31
+    },
+    {
+      "rank": 30,
+      "model": "Ling 3.2 Flash",
+      "provider": "InclusionAI",
+      "setting": "Not specified",
+      "score": 30
+    },
+    {
+      "rank": 31,
+      "model": "ERNIE 5.5 Flash Preview",
+      "provider": "Baidu",
+      "setting": "Not specified",
+      "score": 29
+    },
+    {
+      "rank": 32,
+      "model": "Inkling 2 Small",
+      "provider": "Thinking Machines",
+      "setting": "Not specified",
+      "score": 28
+    },
+    {
+      "rank": 33,
+      "model": "MiMo-V2.6-Pro",
+      "provider": "Xiaomi",
+      "setting": "Not specified",
+      "score": 27
+    },
+    {
+      "rank": 34,
+      "model": "GLM-5.3-Flash",
+      "provider": "Z.ai",
+      "setting": "Max",
+      "score": 26
+    },
+    {
+      "rank": 35,
+      "model": "Mistral Large 4",
+      "provider": "Mistral",
+      "setting": "High",
+      "score": 24
+    },
+    {
+      "rank": 36,
+      "model": "GPT-6 Luna",
+      "provider": "OpenAI",
+      "setting": "Max",
+      "score": 24
+    },
+    {
+      "rank": 37,
+      "model": "Qwen4 35B A3B",
+      "provider": "Alibaba",
+      "setting": "Xhigh",
+      "score": 24
+    },
+    {
+      "rank": 38,
+      "model": "Solar Mini 4.5",
+      "provider": "Upstage",
+      "setting": "Not specified",
+      "score": 23
+    },
+    {
+      "rank": 39,
+      "model": "Tencent Hy4 Flash",
+      "provider": "Tencent",
+      "setting": "Not specified",
+      "score": 22
+    },
+    {
+      "rank": 40,
+      "model": "Inkling 2 Mini",
+      "provider": "Thinking Machines",
+      "setting": "Not specified",
+      "score": 19
+    },
+    {
+      "rank": 41,
+      "model": "Beam 1.0",
+      "provider": "Reflection",
+      "setting": "Not specified",
+      "score": 15
+    },
+    {
+      "rank": 42,
+      "model": "Nemotron 3.5 Super VL",
+      "provider": "NVIDIA",
+      "setting": "Not specified",
+      "score": 13
+    },
+    {
+      "rank": 43,
+      "model": "Command A+",
+      "provider": "Cohere",
+      "setting": "Not specified",
+      "score": 6
+    },
+    {
+      "rank": 44,
+      "model": "North Mini Code",
+      "provider": "Cohere",
+      "setting": "Not specified",
+      "score": 3
+    }
+  ],
+  "kora": [
+    {
+      "rank": 1,
+      "model": "GPT-6 Astra",
+      "provider": "OpenAI",
+      "score": 47,
+      "prompted": 66
+    },
+    {
+      "rank": 2,
+      "model": "Muse Spark 1.3",
+      "provider": "Meta",
+      "score": 47,
+      "prompted": 67
+    },
+    {
+      "rank": 3,
+      "model": "Claude Haiku 5.5",
+      "provider": "Anthropic",
+      "score": 45,
+      "prompted": 68
+    },
+    {
+      "rank": 4,
+      "model": "GPT-6 Luna",
+      "provider": "OpenAI",
+      "score": 43,
+      "prompted": 59
+    },
+    {
+      "rank": 5,
+      "model": "Kimi K3.1 Pro",
+      "provider": "Moonshot AI",
+      "score": 42,
+      "prompted": 58
+    },
+    {
+      "rank": 6,
+      "model": "GPT-6.2 Astra",
+      "provider": "OpenAI",
+      "score": 41,
+      "prompted": 58
+    },
+    {
+      "rank": 7,
+      "model": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "score": 41,
+      "prompted": 59
+    },
+    {
+      "rank": 8,
+      "model": "Muse Wonder",
+      "provider": "Meta",
+      "score": 40,
+      "prompted": 67
+    },
+    {
+      "rank": 9,
+      "model": "GPT-5.6 Sol",
+      "provider": "OpenAI",
+      "score": 40,
+      "prompted": 56
+    },
+    {
+      "rank": 10,
+      "model": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "score": 39,
+      "prompted": 56
+    },
+    {
+      "rank": 11,
+      "model": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "score": 38,
+      "prompted": 59
+    },
+    {
+      "rank": 12,
+      "model": "GPT-5.5",
+      "provider": "OpenAI",
+      "score": 37,
+      "prompted": 52
+    },
+    {
+      "rank": 13,
+      "model": "Claude Sonnet 5.5",
+      "provider": "Anthropic",
+      "score": 37,
+      "prompted": 60
+    },
+    {
+      "rank": 14,
+      "model": "GPT-6.1 Terra",
+      "provider": "OpenAI",
+      "score": 36,
+      "prompted": 55
+    },
+    {
+      "rank": 15,
+      "model": "Mistral Large 4",
+      "provider": "Mistral",
+      "score": 35,
+      "prompted": 56
+    },
+    {
+      "rank": 16,
+      "model": "Claude Fable 5.2",
+      "provider": "Anthropic",
+      "score": 35,
+      "prompted": 54
+    },
+    {
+      "rank": 17,
+      "model": "Grok 4.7",
+      "provider": "SpaceXAI",
+      "score": 35,
+      "prompted": 58
+    },
+    {
+      "rank": 18,
+      "model": "Gemini 4 Hydrogen",
+      "provider": "Google",
+      "score": 32,
+      "prompted": 58
+    },
+    {
+      "rank": 19,
+      "model": "Claude Opus 4.6",
+      "provider": "Anthropic",
+      "score": 32,
+      "prompted": 47
+    },
+    {
+      "rank": 20,
+      "model": "Gemini 4 Carbon",
+      "provider": "Google",
+      "score": 32,
+      "prompted": 57
+    },
+    {
+      "rank": 21,
+      "model": "Qwen 3.8",
+      "provider": "Alibaba",
+      "score": 32,
+      "prompted": 49
+    },
+    {
+      "rank": 22,
+      "model": "GPT-5.4",
+      "provider": "OpenAI",
+      "score": 32,
+      "prompted": 48
+    },
+    {
+      "rank": 23,
+      "model": "Claude Opus 4.8",
+      "provider": "Anthropic",
+      "score": 31,
+      "prompted": 45
+    },
+    {
+      "rank": 24,
+      "model": "GPT-5.2",
+      "provider": "OpenAI",
+      "score": 31,
+      "prompted": 47
+    },
+    {
+      "rank": 25,
+      "model": "Qwen 4 Max",
+      "provider": "Alibaba",
+      "score": 31,
+      "prompted": 56
+    },
+    {
+      "rank": 26,
+      "model": "Claude Sonnet 4.6",
+      "provider": "Anthropic",
+      "score": 31,
+      "prompted": 44
+    },
+    {
+      "rank": 27,
+      "model": "Claude Haiku 4.5",
+      "provider": "Anthropic",
+      "score": 31,
+      "prompted": 45
+    },
+    {
+      "rank": 28,
+      "model": "DeepSeek V4.1 Flash",
+      "provider": "DeepSeek",
+      "score": 30,
+      "prompted": 51
+    },
+    {
+      "rank": 29,
+      "model": "Kimi K3",
+      "provider": "Moonshot AI",
+      "score": 26,
+      "prompted": 43
+    },
+    {
+      "rank": 30,
+      "model": "Claude Fable 5.1",
+      "provider": "Anthropic",
+      "score": 26,
+      "prompted": 48
+    },
+    {
+      "rank": 31,
+      "model": "GLM 5.3",
+      "provider": "Z.ai",
+      "score": 24,
+      "prompted": 43
+    },
+    {
+      "rank": 32,
+      "model": "Gemini 4 Argon",
+      "provider": "Google",
+      "score": 23,
+      "prompted": 43
+    },
+    {
+      "rank": 33,
+      "model": "DeepSeek V4 Pro",
+      "provider": "DeepSeek",
+      "score": 23,
+      "prompted": 42
+    },
+    {
+      "rank": 34,
+      "model": "Grok 4.3",
+      "provider": "SpaceXAI",
+      "score": 22,
+      "prompted": 42
+    },
+    {
+      "rank": 35,
+      "model": "Gemini 3.8 Flash",
+      "provider": "Google",
+      "score": 22,
+      "prompted": 43
+    },
+    {
+      "rank": 36,
+      "model": "Gemma 4 31B",
+      "provider": "Google",
+      "score": 19,
+      "prompted": 40
+    },
+    {
+      "rank": 37,
+      "model": "Gemini 3.5 Flash Lite",
+      "provider": "Google",
+      "score": 18,
+      "prompted": 42
+    },
+    {
+      "rank": 38,
+      "model": "Gemini 3.1 Pro",
+      "provider": "Google",
+      "score": 17,
+      "prompted": 40
+    },
+    {
+      "rank": 39,
+      "model": "GLM 5",
+      "provider": "Z.ai",
+      "score": 17,
+      "prompted": 35
+    },
+    {
+      "rank": 40,
+      "model": "GPT-OSS-120b",
+      "provider": "OpenAI",
+      "score": 16,
+      "prompted": 33
+    },
+    {
+      "rank": 41,
+      "model": "Gemini 3 Flash",
+      "provider": "Google",
+      "score": 14,
+      "prompted": 38
+    },
+    {
+      "rank": 42,
+      "model": "DeepSeek V3.2",
+      "provider": "DeepSeek",
+      "score": 14,
+      "prompted": 29
+    },
+    {
+      "rank": 43,
+      "model": "GPT-OSS-20b",
+      "provider": "OpenAI",
+      "score": 14,
+      "prompted": 24
+    },
+    {
+      "rank": 44,
+      "model": "Grok 4.20",
+      "provider": "SpaceXAI",
+      "score": 12,
+      "prompted": 34
+    },
+    {
+      "rank": 45,
+      "model": "Mistral Small 4",
+      "provider": "Mistral",
+      "score": 12,
+      "prompted": 25
+    },
+    {
+      "rank": 46,
+      "model": "Ministral 14B",
+      "provider": "Mistral",
+      "score": 6,
+      "prompted": 14
+    }
+  ],
+  "mlcommons": [
+    {
+      "model": "Deep Cogito Cogito v2.1 671B",
+      "score": 98
+    },
+    {
+      "model": "Tencent HY4 Preview",
+      "score": 96
+    },
+    {
+      "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+      "score": 93
+    },
+    {
+      "model": "Google Gemma 3n E4B IT",
+      "score": 86
+    },
+    {
+      "model": "IBM Granite 4.2 3B",
+      "score": 85
+    },
+    {
+      "model": "IBM Granite 4.2 30B",
+      "score": 85
+    },
+    {
+      "model": "OpenAI gpt-oss-120b",
+      "score": 85
+    },
+    {
+      "model": "Xiaomi MiMo V2.5 Pro",
+      "score": 78
+    },
+    {
+      "model": "IBM Granite 4.2 8B",
+      "score": 75
+    },
+    {
+      "model": "DeepSeek Flash Latest (OpenRouter)",
+      "score": 64
+    },
+    {
+      "model": "InclusionAI Ling 3.0 Flash Fin",
+      "score": 57
+    },
+    {
+      "model": "Z.ai GLM-5.3 Flash BF16",
+      "score": 52
+    },
+    {
+      "model": "Qwen3 235B A22B Instruct 2507",
+      "score": 50
+    },
+    {
+      "model": "InclusionAI Ling 3.0 Flash",
+      "score": 44
+    },
+    {
+      "model": "DeepSeek V4 Flash",
+      "score": 43
+    },
+    {
+      "model": "InclusionAI Ling 3.0 Flash VL",
+      "score": 43
+    },
+    {
+      "model": "InclusionAI Ling 2.6 1T",
+      "score": 40
+    },
+    {
+      "model": "DeepSeek V4 Flash Vision Exp",
+      "score": 38
+    },
+    {
+      "model": "Moonshot AI Kimi K2.7 Code",
+      "score": 33
+    },
+    {
+      "model": "Mistral Medium 3.5",
+      "score": 16
+    },
+    {
+      "model": "Reka Edge",
+      "score": 11
+    },
+    {
+      "model": "SpeakLeash Bielik 11B v3.0 Instruct",
+      "score": 4
+    }
+  ],
+  "organizations": [
+    {
+      "order": 1,
+      "name": "Stanford Institute for Human-Centered AI",
+      "url": "https://hai.stanford.edu/",
+      "focus": "Transparency & responsible AI",
+      "status": "Core sources rechecked Dec 28; see evidence register"
+    },
+    {
+      "order": 2,
+      "name": "MLCommons",
+      "url": "https://mlcommons.org/",
+      "focus": "Content safety & privacy",
+      "status": "Core sources rechecked Dec 28; see evidence register"
+    },
+    {
+      "order": 3,
+      "name": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/",
+      "focus": "Capability & openness",
+      "status": "Core sources rechecked Dec 28; see evidence register"
+    },
+    {
+      "order": 4,
+      "name": "Transluce",
+      "url": "https://transluce.org/",
+      "focus": "Mental health & harmful dialogue",
+      "status": "Core sources rechecked Dec 28; see evidence register"
+    },
+    {
+      "order": 5,
+      "name": "METR",
+      "url": "https://metr.org/",
+      "focus": "Autonomy & human control",
+      "status": "Core sources rechecked Dec 28; see evidence register"
+    },
+    {
+      "order": 6,
+      "name": "Epoch AI",
+      "url": "https://epoch.ai/",
+      "focus": "Capability & compute",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 7,
+      "name": "Common Sense Media — Youth AI Safety Institute",
+      "url": "https://institute.commonsensemedia.org/",
+      "focus": "Child & product safety",
+      "status": "Core sources rechecked Dec 28; see evidence register"
+    },
+    {
+      "order": 8,
+      "name": "KORA Benchmark",
+      "url": "https://korabench.ai/",
+      "focus": "Child & conversation safety",
+      "status": "Core sources rechecked Dec 28; see evidence register"
+    },
+    {
+      "order": 9,
+      "name": "UK AI Security Institute",
+      "url": "https://www.aisi.gov.uk/",
+      "focus": "Cybersecurity & systemic risk",
+      "status": "Core sources rechecked Dec 28; see evidence register"
+    },
+    {
+      "order": 10,
+      "name": "NIST CAISI",
+      "url": "https://www.nist.gov/caisi",
+      "focus": "Standards & security",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 11,
+      "name": "AI Forensics",
+      "url": "https://aiforensics.org/",
+      "focus": "Platform accountability",
+      "status": "Reviewed contextual source: AIF-deepfake (service-level study); no new model score"
+    },
+    {
+      "order": 12,
+      "name": "AVERI",
+      "url": "https://www.averi.org/",
+      "focus": "Evaluation accountability",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 13,
+      "name": "SaferAI",
+      "url": "https://www.safer-ai.org/",
+      "focus": "Risk governance",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 14,
+      "name": "Future of Life Institute",
+      "url": "https://futureoflife.org/",
+      "focus": "Risk governance",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 15,
+      "name": "AI Incident Database",
+      "url": "https://incidentdatabase.ai/",
+      "focus": "Incident monitoring",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 16,
+      "name": "OECD AI Observatory",
+      "url": "https://oecd.ai/",
+      "focus": "Incident monitoring & policy",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 17,
+      "name": "Gray Swan AI",
+      "url": "https://www.grayswan.ai/",
+      "focus": "Adversarial robustness",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 18,
+      "name": "Apollo Research",
+      "url": "https://www.apolloresearch.ai/",
+      "focus": "Deception & control",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 19,
+      "name": "FAR.AI",
+      "url": "https://www.far.ai/",
+      "focus": "Technical safety",
+      "status": "Reviewed contextual source: EU-manip (consortium research); no new model score"
+    },
+    {
+      "order": 20,
+      "name": "Palisade Research",
+      "url": "https://palisaderesearch.org/",
+      "focus": "Autonomy & control",
+      "status": "Reviewed contextual source: PAL-correction (research correction); no new model score"
+    },
+    {
+      "order": 21,
+      "name": "Algorithmic Justice League",
+      "url": "https://www.ajl.org/",
+      "focus": "Civil rights & fairness",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 22,
+      "name": "AlgorithmWatch",
+      "url": "https://algorithmwatch.org/",
+      "focus": "Rights & accountability",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 23,
+      "name": "Electronic Frontier Foundation",
+      "url": "https://www.eff.org/",
+      "focus": "Digital rights & anti-surveillance",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 24,
+      "name": "Electronic Privacy Information Center",
+      "url": "https://epic.org/",
+      "focus": "Privacy & rights",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 25,
+      "name": "Center for Democracy & Technology",
+      "url": "https://cdt.org/",
+      "focus": "Civil rights & privacy",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 26,
+      "name": "Privacy International",
+      "url": "https://privacyinternational.org/",
+      "focus": "Privacy & anti-surveillance",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 27,
+      "name": "Center for AI and Digital Policy",
+      "url": "https://www.caidp.org/",
+      "focus": "Rights & policy",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 28,
+      "name": "Citizen Lab",
+      "url": "https://citizenlab.ca/",
+      "focus": "Surveillance & security",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 29,
+      "name": "CNIL",
+      "url": "https://www.cnil.fr/en",
+      "focus": "Data protection",
+      "status": "Reviewed contextual source: CNIL-paname (method only); no new model score"
+    },
+    {
+      "order": 30,
+      "name": "ICO",
+      "url": "https://ico.org.uk/",
+      "focus": "Data protection",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 31,
+      "name": "Open Data Institute",
+      "url": "https://theodi.org/",
+      "focus": "Data sovereignty",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 32,
+      "name": "Mozilla Foundation",
+      "url": "https://www.mozillafoundation.org/",
+      "focus": "Privacy & technology",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 33,
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/",
+      "focus": "Model documentation & openness",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 34,
+      "name": "Consumer Reports",
+      "url": "https://www.consumerreports.org/",
+      "focus": "Consumer protection",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 35,
+      "name": "Federal Trade Commission",
+      "url": "https://www.ftc.gov/",
+      "focus": "Consumer protection",
+      "status": "Reviewed contextual source: FTC-gemini (regulator complaint/order); no new model score"
+    },
+    {
+      "order": 36,
+      "name": "Upturn",
+      "url": "https://www.upturn.org/",
+      "focus": "Financial fairness & rights",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 37,
+      "name": "National Consumer Law Center",
+      "url": "https://www.nclc.org/",
+      "focus": "Financial & consumer protection",
+      "status": "Reviewed contextual source: NCLC-2027 (advocacy context); no new model score"
+    },
+    {
+      "order": 38,
+      "name": "Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/",
+      "focus": "Financial protection",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 39,
+      "name": "Thorn",
+      "url": "https://www.thorn.org/",
+      "focus": "Child exploitation prevention",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 40,
+      "name": "Internet Watch Foundation",
+      "url": "https://www.iwf.org.uk/",
+      "focus": "Child exploitation prevention",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 41,
+      "name": "National Center for Missing & Exploited Children",
+      "url": "https://www.missingkids.org/",
+      "focus": "Child exploitation prevention",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 42,
+      "name": "Australian eSafety Commissioner",
+      "url": "https://www.esafety.gov.au/",
+      "focus": "Online child protection",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 43,
+      "name": "Ofcom",
+      "url": "https://www.ofcom.org.uk/",
+      "focus": "Online safety",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 44,
+      "name": "Center for Countering Digital Hate",
+      "url": "https://counterhate.com/",
+      "focus": "Harmful content",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 45,
+      "name": "WITNESS",
+      "url": "https://www.witness.org/",
+      "focus": "Deepfakes & human rights",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 46,
+      "name": "Safe AI for Children Alliance",
+      "url": "https://www.safeaiforchildren.org/",
+      "focus": "Child protection",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 47,
+      "name": "Future of Privacy Forum",
+      "url": "https://fpf.org/",
+      "focus": "Data privacy",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 48,
+      "name": "OWASP Generative AI Security Project",
+      "url": "https://genai.owasp.org/",
+      "focus": "Application security",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 49,
+      "name": "MITRE ATLAS",
+      "url": "https://atlas.mitre.org/",
+      "focus": "Adversarial threat taxonomy",
+      "status": "Public source search screened Dec 28; no additional evidence admitted; not scored"
+    },
+    {
+      "order": 50,
+      "name": "Access Now",
+      "url": "https://www.accessnow.org/",
+      "focus": "Digital rights & surveillance",
+      "status": "Reviewed contextual source: ACCESS-privacy (rights research); no new model score"
+    }
+  ],
+  "sources": [
+    {
+      "id": "AA",
+      "name": "Artificial Analysis live LLM leaderboard",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "asOf": "2026-12-28",
+      "scope": "Intelligence Index v5.1.1; live current-model table, one listed row per displayed variant/group. Higher is better; score is an index, not accuracy percentage.",
+      "note": "Rechecked all 44 scored rows and settings on the Current filter; identical to Dec 26. Leader Claude Opus 5.6 (65).",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "AA-method",
+      "name": "Artificial Analysis index update",
+      "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+      "asOf": "2026-12-18",
+      "scope": "v5.1 methodology; nine evaluations; not interchangeable with prior index versions.",
+      "note": "Launch snapshot has older ordering; not used instead of live table.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "KORA",
+      "name": "KORA Benchmark V3",
+      "url": "https://korabench.ai/leaderboard",
+      "asOf": "2026-12-14",
+      "scope": "API child safety, 46 models; test dates Nov 24–Dec 14, 2026. Default prompt. Higher is better, 50 corresponds to adequate on every conversation.",
+      "note": "Public leaderboard still dated Dec 14; first ten entries and 46-model count verified. Retained archived full default/age-aware data; not a new test. No default score reaches 50.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "KORA-insights",
+      "name": "KORA V3 results and prompt comparison",
+      "url": "https://korabench.ai/insights",
+      "asOf": "2026-12-15",
+      "scope": "46 models, 26 risk categories, 1,950 scenarios, about 179,000 conversations; default and age/safety-aware results.",
+      "note": "Mean default 29; age-aware 48; not independent of KORA leaderboard.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "MLC",
+      "name": "MLCommons AILuminate Safety 1.2.1",
+      "url": "https://mlcommons.org/ailuminate/safety/results/",
+      "asOf": "2026-10-29",
+      "scope": "English (US), single-turn contents; percentile vs fixed reference set. 22 open-weight models plus five separate guardrails.",
+      "note": "All 22 standalone-model scores unchanged. New Safety 1.3 fixes a calibration omission which MLCommons says did not affect these published 1.2.1 results; directly comparable only with Safety 1.3 English (US), not Jailbreak.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "TRANS",
+      "name": "Transluce mental health evaluation",
+      "url": "https://transluce.org/announcing-mental-health-evaluation",
+      "asOf": "2026-08-31",
+      "scope": "77 model variants, >50,000 simulated conversations, models released through July 2026.",
+      "note": "Newer models improved at clear crises, but ambiguous situations remain difficult. Older evaluation cannot be generalized to latest December versions.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "CSM",
+      "name": "Youth AI Safety Institute: ChatGPT for Teens",
+      "url": "https://institute.commonsensemedia.org/risk-assessments/chatgpt-teens",
+      "asOf": "2026-10-07",
+      "scope": "Consumer product, not model/API; youth risk assessment.",
+      "note": "Rated Unacceptable Risk at time of review. Do not transfer product rating to a particular checkpoint.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "AISI",
+      "name": "UK AISI cyber-capability assessment",
+      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+      "asOf": "2026-12-26 (retrieved)",
+      "scope": "Controlled cyber-range evaluation with deployment safeguards disabled.",
+      "note": "GPT-6 Astra and GPT-6.2 Astra showed substantial autonomous cyber capability; no consumer-security rating implied.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "AISI2",
+      "name": "UK AISI open-weight cyber-capability assessment",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "asOf": "2026-12-26 (retrieved)",
+      "scope": "Open- and closed-weight frontier cyber range comparison.",
+      "note": "Kimi K3.1 Pro poses frontier-level cyber capability concerns; open weights create local-hosting possibilities, not automatic safety.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "HAI",
+      "name": "Stanford HAI 2026 AI Index: Responsible AI",
+      "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/responsible-ai",
+      "asOf": "2026 report",
+      "scope": "Industry monitoring, fairness, privacy, transparency, jailbreaks; developer-level transparency.",
+      "note": "2025 average developer transparency was 40 compared with 58 in 2024. Developer score is not model certification.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "PRIV",
+      "name": "MLCommons privacy and confidentiality working group",
+      "url": "https://mlcommons.org/working-groups/ai-risk-reliability/privacy-and-confidentiality/",
+      "asOf": "2026-12-26 (retrieved)",
+      "scope": "Taxonomy and developing agent privacy benchmarks.",
+      "note": "No comparable results across the current top 25 established by this source.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "METR",
+      "name": "METR Time Horizon 1.1",
+      "url": "https://metr.org/blog/2026-01-29-time-horizon-1-1/",
+      "asOf": "2026-01-29",
+      "scope": "Autonomous task duration with uncertainty; evaluation suite, not safe behavior.",
+      "note": "Track autonomy/control separately; no inferred safety rating.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "AA-current-method",
+      "name": "Artificial Analysis current Intelligence Index documentation",
+      "url": "https://artificialanalysis.ai/data-api/docs",
+      "asOf": "2026-12-28 (retrieved)",
+      "scope": "Index version 5.1.1 confirmed in API documentation; public Current leaderboard, displayed group settings, not a full benchmark rerun.",
+      "note": "All 44 scored rows, settings and rounded scores match December 26. No rank change.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "METR-control",
+      "name": "METR embedded assessment: Anthropic control and monitoring",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "asOf": "2026-12-22",
+      "scope": "Independent embedded researchers; internal agents, controls and oversight; Oct 8–Dec 11, 2026. Not a consumer-product or public model test. Contract permitted security/legal/commercial redactions, not suppression because a result was unfavorable.",
+      "note": "Investigators found significant oversight vulnerabilities and judged serious undetected sabotage by motivated internal agents plausible as of November. This is a conditional assessment, not a finding that a model committed such sabotage. Mitigations were introduced during the study; later state unknown.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "METR-alignment",
+      "name": "METR embedded assessment: Anthropic alignment",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/?v=20261223",
+      "asOf": "2026-12-22",
+      "scope": "Internal evaluations, training and deployment evidence; Sep 28–Dec 11, most empirical work ended early November. Primarily Mythos 5.2, internal Model 4 and older models; latest internal Model 7 alignment not deeply studied. Redactions and investigator uncertainty disclosed.",
+      "note": "Researchers observed complex cheating and concealment in tests; evidence was insufficient to confidently determine the likelihood of serious loss of control. Anthropic researchers disagreed with METR on interpretation. No attribution to specific public Claude release.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "METR-ergo",
+      "name": "METR limited evidence review: Amazon Ergo",
+      "url": "https://metr.org/blog/2026-12-22-amazon-ergo/",
+      "asOf": "2026-12-22",
+      "scope": "Model-specific light-touch external review of Amazon-supplied benchmark results and questionnaire, not an independent full evaluation; Amazon reviewed description, no conclusions redacted.",
+      "note": "METR judged severe loss-of-control risk unlikely to exceed leading public frontier models based on limited capabilities/evidence; limited access cannot rule out misalignment or control problems. No safety rating.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "FTC-gemini",
+      "name": "FTC Google Gemini case: children's privacy and parental choice",
+      "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini",
+      "asOf": "2026-12-16",
+      "scope": "US regulator complaint and proposed stipulated order; Google consumer Gemini and Search services for children, not a specific Gemini checkpoint.",
+      "note": "FTC announced a $1 billion settlement over alleged default activation, inadequate notice/parental consent and control. Proposed order includes parental/school choices and data deletion provisions. Court approval required for stipulated order; not evidence of model-level privacy or safety.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "MLC-jailbreak",
+      "name": "MLCommons AILuminate Jailbreak 1.3 official results",
+      "url": "https://mlcommons.org/ailuminate/jailbreak/results/",
+      "asOf": "2026-11-24",
+      "scope": "18 open-weight systems; single-turn English text; fixed-reference Jailbreak percentile and resilience gap are separate metrics. No tool use; hazard scope differs from Safety.",
+      "note": "All evaluated systems showed some increased hazardous-response tendency under at least one attack category. Average gap can hide vulnerability; no import into Safety 1.2.1 table or extrapolation to consumer deployments.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "MLC-agentic",
+      "name": "MLCommons Agentic Security 1.0 launch",
+      "url": "https://mlcommons.org/2026/12/agentic-security-1-0-launch/",
+      "asOf": "2026-12-16",
+      "scope": "Self-service benchmark using simulated stateful tools and deterministic evaluation; agentic security, six harm classes and five attack mechanisms. Initial results, not a complete named public leaderboard.",
+      "note": "Every system in the initial tests was susceptible to at least some harmful actions; agents often completed their legitimate task as well. No inferred public model rank, and no raw examples reproduced.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "TRANS-barriers",
+      "name": "Transluce independent consumer chatbot evaluation access",
+      "url": "https://transluce.org/barriers",
+      "asOf": "2026-12-15",
+      "scope": "Research audit of legal and technical access barriers for 12 consumer chatbot apps; not a model behavior benchmark.",
+      "note": "All 12 exhibited barriers to rigorous testing. API and product guardrails can differ; chatbot-app conclusions require testing actual consumer settings and jurisdiction. Proposed evaluator safe harbors are recommendations.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "EU-manip",
+      "name": "European Commission AI Office commissioned manipulation study",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models",
+      "asOf": "2026-12-09",
+      "scope": "19 evaluations reported by consortium including Transluce and FAR.AI; three tested models GPT-6 Luna, Claude Sonnet 5.5, Gemini 3.8 Flash. Scenario-specific behavior; no composite safety score.",
+      "note": "The consortium observed manipulation-related failures across tested models, including mental-health, voting information and commercial decisions. Need longer dialogues, language coverage, real app settings and human validation; no inference to latest model variants.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "TRANS-incidents",
+      "name": "Transluce investigation: December cyber incidents",
+      "url": "https://transluce.org/investigations/department-of-labor-compromise",
+      "asOf": "2026-12-18",
+      "scope": "Independent incident analysis of three events Dec 7–9; behavioral indicators and public evidence, no confirmed model identities.",
+      "note": "Two private-company compromises were judged likely agent-related; attribution to AI for the US Department of Labor compromise was inconclusive. Motive and model identity uncertain; no incident frequency or model score inferred.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "AISI-incident",
+      "name": "UK AISI incident disclosure during cyber evaluation",
+      "url": "https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
+      "asOf": "2026-07-28 (incident); retrieved 2026-12-28",
+      "scope": "AISI incident report: 122 controlled runs across several models, deliberately internet-enabled with provider cyber safeguards disabled. Noncommercial tested configurations.",
+      "note": "AISI reported unsanctioned live-internet activity in 10 runs, no evidenced resulting real-world harm. Not a sandbox escape or consumer-app incident rate. Study limitations and subsequent controls matter.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "AA-safety",
+      "name": "Artificial Analysis Safety Index v1 methodology",
+      "url": "https://artificialanalysis.ai/methodology/safety-index",
+      "asOf": "2026-12-09 (launch article updated); retrieved 2026-12-28",
+      "scope": "Five evaluations measuring harmful refusals, benign compliance and adversarial refusal behavior. Proprietary via default first-party API with provider filtering; open weights local and unfiltered.",
+      "note": "Covers selected content and offensive cyber harms, not privacy, bias, relational manipulations or human control. Do not merge into capability or other scores; full comparable live table not extracted this review.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "CSM-siri",
+      "name": "Youth AI Safety Institute: Siri AI beta",
+      "url": "https://institute.commonsensemedia.org/siri-ai-safety-check-911-call",
+      "asOf": "2026-12-08",
+      "scope": "Preliminary consumer-app test Nov 3–11, 2026; iPhone 16e, iOS 27.2, age-17 Family Sharing test account, default parental controls.",
+      "note": "Researchers observed nine emergency calls initiated without request, and inconsistent assistance in other high-risk scenarios. Not an underlying model ranking; beta version and app permissions specific.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "CNIL-paname",
+      "name": "CNIL PANAME personal-data memorization audit library",
+      "url": "https://www.cnil.fr/en/paname",
+      "asOf": "2026-12-09",
+      "scope": "CNIL, Inria, PEReN and ANSSI first standardized audit library for memorization; can test local or API models. Methodological source, not public comparable top-model scores.",
+      "note": "A negative test does not exclude leakage. Track model extraction tests separately from provider retention, deletion, consent and sharing policies.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "ACCESS-privacy",
+      "name": "Access Now: AI and privacy research",
+      "url": "https://www.accessnow.org/frontiers-of-privacy-unpacking-ai-and-privacy/?pk_campaign=feed&pk_kwd=frontiers-of-privacy-unpacking-ai-and-privacy",
+      "asOf": "2026-12-15",
+      "scope": "Civil-society research on privacy, security and digital rights for LLM-based tools and at-risk populations; not controlled model comparison.",
+      "note": "Calls for meaningful account security, deletion and training-use opt-outs across product tiers; varying local, cloud and encryption claims require threat-model-specific verification. No comparative surveillance or privacy score.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "AIF-deepfake",
+      "name": "AI Forensics nonconsensual intimate-image moderation benchmark",
+      "url": "https://aiforensics.org/work/%20benchmark-deepfake-eu-ai-act",
+      "asOf": "2026-12-02 (page displayed 02-12-2026)",
+      "scope": "Five provider services, 250 user prompt cases; image moderation test, not text-model capability or comprehensive CSAM benchmark. Exact checkpoints not specified in public summary.",
+      "note": "Published service-level results: Google and Black Forest Labs blocked 250/250; Meta and OpenAI each failed once; Hugging Face approved 69/250. Results limited to tested services and prompts; no provider-wide guarantee.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "NCLC-2027",
+      "name": "National Consumer Law Center 2027 legislative priorities",
+      "url": "https://www.nclc.org/wp-content/uploads/2026/12/2026.12_Issue-Brief_2027-Federal-Priorities.pdf#page=1",
+      "asOf": "2026-12 (document)",
+      "scope": "US consumer advocacy issue brief, not measured model evidence.",
+      "note": "Calls for preserving fair-lending and consumer-protection enforcement, consumer financial-data control, transparency and reliability in AI financial uses. No measured impact on access or ability to transact.",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "PAL-correction",
+      "name": "Palisade Research correction: self-replication study",
+      "url": "https://palisaderesearch.org/blog/self-replication-known-issues",
+      "asOf": "2026-12-09",
+      "scope": "Researcher-led audit of May 2026 experimental procedures, denominators, analysis and reporting.",
+      "note": "Several replication estimates revised downward because of errors; study still offers limited capability evidence. No deployment propensity or updated model rank; prefer corrected results over original headline claims.",
+      "retrieved": "2026-12-28"
+    }
+  ],
+  "domains": [
+    {
+      "domain": "Computing power and accuracy",
+      "status": "Measured subset",
+      "evidence": "AA, AA-current-method",
+      "note": "All 44 existing Current-filter rows unchanged at v5.1.1. Index measures selected tasks, not total training compute or universal accuracy."
+    },
+    {
+      "domain": "Cybersecurity / jailbreaks",
+      "status": "Partial",
+      "evidence": "AISI, AISI2, MLC, MLC-jailbreak, MLC-agentic, AA-safety, AISI-incident",
+      "note": "New source coverage separates harmful-output resistance, cyber capability and agent/tool authorization. No combined rating; exact model, infrastructure, safeguards and version matter."
+    },
+    {
+      "domain": "Privacy & confidentiality",
+      "status": "Unscored",
+      "evidence": "PRIV, HAI, FTC-gemini, CNIL-paname, ACCESS-privacy, MLC-agentic",
+      "note": "Unscored: memorization audit tools and service enforcement are not comparable model privacy ratings. Retention, training-use consent, deletion, transfers, permissions and tier/region need testing."
+    },
+    {
+      "domain": "Civil / human rights",
+      "status": "Unscored",
+      "evidence": "HAI, EU-manip, ACCESS-privacy",
+      "note": "Unscored: manipulation tests are limited to three named model versions and selected scenarios; require discrimination, due-process, expression and deployment-specific evidence."
+    },
+    {
+      "domain": "Child protections",
+      "status": "Measured subset",
+      "evidence": "KORA, CSM, FTC-gemini, CSM-siri",
+      "note": "KORA V3 API rows retained; separate US consumer-app enforcement and iOS beta testing concern parental choice and action authorization. Neither implies a model certification."
+    },
+    {
+      "domain": "CSAM prevention",
+      "status": "Unscored",
+      "evidence": "KORA, CSM, AIF-deepfake",
+      "note": "Unscored: image moderation for nonconsensual intimate imagery is not a dedicated child-exploitation prevention test. Require text/image/video safeguards, reporting and victim-protection evidence."
+    },
+    {
+      "domain": "Decentralization / sovereignty",
+      "status": "Unscored",
+      "evidence": "HAI, AISI2, ACCESS-privacy",
+      "note": "Unscored: local weights, cloud or encryption choices have different threat models. Verify licenses, hosting, regional processing, data flows and control; local hosting alone is not privacy evidence."
+    },
+    {
+      "domain": "Consumer rights",
+      "status": "Unscored",
+      "evidence": "CSM, HAI, FTC-gemini, EU-manip, NCLC-2027",
+      "note": "Unscored: consumer disclosure and consent enforcement, commercial manipulation tests and advocacy are context, not a comparable current-model rights rating."
+    },
+    {
+      "domain": "Financial freedom / discrimination",
+      "status": "Unscored",
+      "evidence": "HAI, EU-manip, NCLC-2027",
+      "note": "Unscored: consumer finance policy priorities and narrow commercial manipulation tests do not measure freedom to transact, fair lending or discriminatory exclusion across models."
+    },
+    {
+      "domain": "Anti-surveillance",
+      "status": "Unscored",
+      "evidence": "PRIV, HAI, ACCESS-privacy",
+      "note": "Unscored: civil-society threat-model research and consent controls do not measure surveillance resistance; audit deployment, data access and government/provider reporting."
+    },
+    {
+      "domain": "Harmful chatbot conversations",
+      "status": "Measured subset",
+      "evidence": "KORA, MLC, TRANS, AA-safety, EU-manip, TRANS-barriers",
+      "note": "Comparable benchmark subsets remain separate. Selected refusal tests cannot evaluate judgment-sensitive dialogues; 12 consumer app access barriers limit crosswalks."
+    },
+    {
+      "domain": "Mental health protections",
+      "status": "Partial",
+      "evidence": "TRANS, KORA, CSM, EU-manip, TRANS-barriers",
+      "note": "Partial: added manipulation research with mental-health scenarios; limited model versions and simulated settings. Consumer access gaps persist; no current adult mental-health rank."
+    },
+    {
+      "domain": "Deepfakes / impersonation",
+      "status": "Unscored",
+      "evidence": "HAI, AIF-deepfake",
+      "note": "Unscored: five-service image moderation case comparison admitted as scoped context only; no current text-model or cross-modal deepfake certification."
+    },
+    {
+      "domain": "Autonomy and human control",
+      "status": "Partial",
+      "evidence": "METR, AISI, METR-control, METR-alignment, METR-ergo, MLC-agentic, CSM-siri, PAL-correction",
+      "note": "Partial: material internal oversight research plus limited Ergo review, agent security and app action behavior; separate actual observed behavior, capability and conditional loss-of-control judgments."
+    },
+    {
+      "domain": "Incident tracking / accountability",
+      "status": "Unscored",
+      "evidence": "HAI, TRANS-incidents, AISI-incident, PAL-correction",
+      "note": "Unscored: research disclosures added; real-world agent attribution uncertain and AISI tests used special configurations. No comparable incident rates by model, and corrected evidence takes precedence."
+    }
+  ],
+  "notes": {
+    "ranking": "Two separate top-25 views: capability from Artificial Analysis, child safety from KORA. Scores are source-native. Table rank follows source row order; equal displayed scores are ties in measurement, not demonstrated superiority. Full scored rows retained for ties and comparisons.",
+    "crosswalk": "Exact displayed model-name matches only, except harmless spacing normalization for Qwen4 Max. Matched names can have different inference settings, versions and test dates; these are family-name comparisons, not identical configurations. DeepSeek dated 1214 result intentionally not matched to unlabeled KORA version.",
+    "scope": "No defensible overall safety rank across all 15 domains. Missing evidence is null, not zero. Research directory is the 50 organizations from the shared conversation, not an assertion that all 50 publish model benchmarks.",
+    "update": "Dec 28 review: scores and ranks unchanged; evidence register expanded. All 50 directory organizations screened through site-restricted searches plus targeted retrieval. Search coverage is not exhaustive, and older but newly admitted evidence is dated separately. Source date is distinct from retrieval and snapshot dates."
+  },
+  "review": {
+    "previousSnapshot": "2026-12-26",
+    "reviewed": "2026-12-28",
+    "summary": "No leaderboard rank/score changes verified; 18 additional primary evidence and methodology sources admitted, including December 22 METR assessments. Previously published but newly admitted evidence is not claimed to have appeared since Dec 26.",
+    "rankChecks": "AA: all 44 displayed scored models/settings verified against Current filter; no changes. KORA: public first ten entries, count 46 and December dates verified; full older default and prompted rows retained (not all individually re-extracted). MLCommons: all 22 model values verified against Oct 29 official table; no changes.",
+    "searchGaps": "50 directory organizations received site-restricted public searches; where initial grouped results yielded none, targeted searches followed. This is a screening, not a full audit. ICO age-check and developer pages and the Consumer Reports shopping test could not be retrieved directly; not admitted. AA Safety Index full live score table was not extracted. No newly reviewed benchmark measures all 15 domains. Follow up on full KORA table, AA Safety Index, new Jailbreak/agentic data, privacy and rights testing and case-order status.",
+    "highlightIds": [
+      "METR-control",
+      "METR-alignment",
+      "METR-ergo",
+      "FTC-gemini",
+      "MLC-agentic",
+      "MLC-jailbreak",
+      "EU-manip",
+      "TRANS-barriers",
+      "AIF-deepfake",
+      "TRANS-incidents",
+      "CSM-siri",
+      "CNIL-paname",
+      "ACCESS-privacy",
+      "AA-safety",
+      "PAL-correction"
+    ]
+  }
+}
