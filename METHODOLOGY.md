@@ -29,6 +29,7 @@ Prefer official evaluator result tables, reproducible methodology, dated indepen
 - Preserve all previous dated snapshots; update docs/data/latest.json only after reviewed evidence is recorded.
 - Save an identical copy as docs/data/snapshots/YYYY-MM-DD.json and append the file to docs/data/index.json; never overwrite an earlier archive. Commit latest, new immutable snapshot and index atomically. Distinguish the date of publication or measurement, retrieval date, and snapshot date. If older evidence is newly added, identify it as such.
 - Run python3 scripts/validate.py. If results are unavailable or noncomparable, keep previous value and clearly label underlying date; add an evidence gap rather than guessing.
+- If a dated snapshot already exists for the current review date, preserve it and the matching latest/index files. Record material same-day contextual findings and verification in a dated [review addendum](reviews/) outside the snapshot index, then recheck and incorporate the evidence in the next distinct dated snapshot; never backdate, future-date, or overwrite data to accommodate an extra review.
 - Submit a descriptive reviewed commit to main with changed ranks, methodology shifts, and monitored evidence. Do not update ranks when only contextual evidence changes. Accept factual correction issues; make any correction in a new dated snapshot.
 
 ## Contextual evidence and weekly review (v1.1)
